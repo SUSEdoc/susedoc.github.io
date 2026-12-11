@@ -111,7 +111,11 @@
     <xsl:variable name="docname">
       <xsl:choose>
         <xsl:when test="@outputname"><xsl:value-of select="@outputname"/></xsl:when>
-        <xsl:otherwise><xsl:value-of select="@doc"/></xsl:otherwise>
+        <xsl:otherwise>
+          <xsl:call-template name="basename">
+            <xsl:with-param name="path" select="@doc"/>
+          </xsl:call-template>
+        </xsl:otherwise>
       </xsl:choose>
     </xsl:variable>
     <xsl:variable name="formats">
@@ -133,6 +137,18 @@
         </xsl:call-template>
       </ul>
     </li>
+  </xsl:template>
+
+  <xsl:template name="basename">
+    <xsl:param name="path"/>
+    <xsl:choose>
+      <xsl:when test="contains($path, '/')">
+        <xsl:call-template name="basename">
+          <xsl:with-param name="path" select="substring-after($path, '/')"/>
+        </xsl:call-template>
+      </xsl:when>
+      <xsl:otherwise><xsl:value-of select="$path"/></xsl:otherwise>
+    </xsl:choose>
   </xsl:template>
 
   <xsl:template match="format/@dir"><xsl:value-of select="."/><xsl:text> </xsl:text></xsl:template>

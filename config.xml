@@ -103,6 +103,7 @@
   <doc cat="sles16.1"  doc="en/SLES-x86-64-agama-automated-installation" branches="SLE16.1">Automated installation of SUSE Linux Enterprise Server using Agama</doc>
   <doc cat="sles16.1"  doc="en/SLES-x86-64-agama-autoyast-profiles" branches="SLE16.1">Using AutoYaST Profiles with Agama on SUSE Linux Enterprise Server</doc>
   <doc cat="sles16.1"  doc="en/SLES-snapper-basics" branches="SLE16.1">Snapper basics</doc>
+  <doc cat="sles16.1"  doc="en/SLES-btrfs-subvolumes-snapshots" branches="SLE16.1">Btrfs Subvolumes and Snapshots Explained</doc>
   <doc cat="sles16.1"  doc="en/SLES-copy-file-rsync" branches="SLE16.1">Copying Files and Directories with rsync</doc>
   <doc cat="sles16.1"  doc="en/SLE-os-identification" branches="SLE16.1">SLE OS identification</doc>
   <doc cat="sles16.1"  doc="en/SLES-SELinux" branches="SLE16.1">Understanding SELinux Basics</doc>
